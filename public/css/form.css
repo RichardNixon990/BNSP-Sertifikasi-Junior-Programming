@@ -1,0 +1,151 @@
+/* Light Elegant Mode */
+.container.mt-4 {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 0 15px;
+}
+
+.card-body {
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.12);
+    padding: 2.5rem;
+    color: #2d3748;
+    border: 1px solid #e2e8f0;
+}
+
+.form-label {
+    font-weight: 600;
+    color: #2d3748;
+    margin-bottom: 0.75rem;
+    display: block;
+    font-size: 1.05rem;
+}
+
+.form-control {
+    border: 2px solid #cbd5e0;
+    border-radius: 10px;
+    padding: 0.85rem 1.2rem;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    background-color: #fff;
+    color: #2d3748;
+}
+
+.form-control:focus {
+    border-color: #4299e1;
+    box-shadow: 0 0 0 3px rgba(66, 153, 225, 0.25);
+    background-color: #fff;
+}
+
+.form-control::placeholder {
+    color: #a0aec0;
+}
+
+.form-control.is-invalid {
+    border-color: #e53e3e;
+    background-image: none;
+}
+
+.form-control.is-invalid:focus {
+    border-color: #e53e3e;
+    box-shadow: 0 0 0 3px rgba(229, 62, 62, 0.25);
+}
+
+.invalid-feedback {
+    color: #e53e3e;
+    font-weight: 500;
+    margin-top: 0.5rem;
+}
+
+.btn {
+    border-radius: 10px;
+    padding: 0.85rem 2rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    border: none;
+    font-size: 1rem;
+}
+
+.btn-secondary {
+    background: linear-gradient(145deg, #a0aec0, #718096);
+    color: white;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.btn-secondary:hover {
+    background: linear-gradient(145deg, #718096, #4a5568);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.btn-success {
+    background: linear-gradient(145deg, #38a169, #2f855a);
+    color: white;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.btn-success:hover {
+    background: linear-gradient(145deg, #2f855a, #276749);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.d-flex.justify-content-between {
+    margin-top: 2.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid #e2e8f0;
+}
+
+/* File input custom styling for light mode */
+input[type="file"]::file-selector-button {
+    background: linear-gradient(145deg, #edf2f7, #e2e8f0);
+    border: 1px solid #cbd5e0;
+    padding: 0.6rem 1.2rem;
+    border-radius: 6px;
+    margin-right: 1rem;
+    transition: all 0.3s ease;
+    color: #2d3748;
+    font-weight: 500;
+}
+
+input[type="file"]::file-selector-button:hover {
+    background: linear-gradient(145deg, #e2e8f0, #cbd5e0);
+}
+
+/* Textarea styling */
+textarea.form-control {
+    min-height: 180px;
+    resize: vertical;
+}
+
+/* Glow effect on focus */
+.form-control:focus {
+    animation: inputGlow 1.5s infinite alternate;
+}
+
+@keyframes inputGlow {
+    from {
+        box-shadow: 0 0 0 3px rgba(66, 153, 225, 0.25);
+    }
+    to {
+        box-shadow: 0 0 0 3px rgba(66, 153, 225, 0.4);
+    }
+}
+
+/* Responsive adjustments */
+@media (max-width: 576px) {
+    .card-body {
+        padding: 1.8rem;
+    }
+
+    .d-flex.justify-content-between {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .btn {
+        width: 100%;
+        text-align: center;
+    }
+}
